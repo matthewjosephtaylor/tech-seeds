@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#091012">
+  <title>Molecular Aquarium</title>
+  <style>html{color-scheme:dark;background:#091012;color:#e1eeea}[hidden]{display:none!important}</style>
+  <script type="module" crossorigin src="./assets/index-B-1mSijF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-8BrrlhTI.css">
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="pause-icon" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
+    <symbol id="glass-icon" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="exit-icon" viewBox="0 0 24 24"><path d="M4 10h6V4m4 0v6h6m0 4h-6v6m-4 0v-6H4"/></symbol>
+    <symbol id="orbit-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-32 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(48 12 12)"/></symbol>
+    <symbol id="cube-icon" viewBox="0 0 24 24"><path d="m12 3 8 4.6v8.8L12 21l-8-4.6V7.6L12 3Zm0 18v-8.7m-7.8-4 7.8 4 7.8-4"/></symbol>
+    <symbol id="atmosphere-icon" viewBox="0 0 24 24"><path d="M3 12h3l2-5 3 10 2-5h4m2-6v6m-3-3h6"/></symbol>
+    <symbol id="shuffle-icon" viewBox="0 0 24 24"><path d="M4 7h2.4c2.4 0 3.6 2.2 5.6 5s3.2 5 5.6 5H21m-3-3 3 3-3 3M4 17h2.4c1.1 0 2-.5 2.9-1.4m5.4-7.2c.9-.9 1.8-1.4 2.9-1.4H21m-3-3 3 3-3 3"/></symbol>
+    <symbol id="habitat-icon" viewBox="0 0 40 40"><path d="M9 9h22a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3Z"/><path d="M7 23c6 3 9-3 15-1s7 5 12 1m-25-5c4-3 8-6 12-5"/><circle cx="24" cy="17" r="2.4"/><circle cx="30" cy="13" r=".8"/></symbol>
+    <symbol id="fold-icon" viewBox="0 0 40 40"><path d="M7 26C3 14 25 6 27 13s-20 12-18 16 25-6 23-14-17-3-16 7 12 12 18 5M8 17c4 5 24 12 25 6"/><path d="m27 29 5-2-2 5"/></symbol>
+    <symbol id="enzyme-icon" viewBox="0 0 40 40"><path d="M22 19c-5-1-4 7 0 6 4 0 5 4 1 7-6 4-16 1-18-6-3-9 4-18 12-18 5 0 10 4 9 8-1 2-2 3-4 3Z"/><path d="m26 22 4-4 4 3-4 5Z"/><circle cx="35" cy="12" r="1.5"/></symbol>
+    <symbol id="vesicle-icon" viewBox="0 0 40 40"><path d="M8 30c7-4 17 4 24 0m-24 4c7-4 17 4 24 0"/><circle cx="20" cy="16" r="9"/><circle cx="20" cy="16" r="6" stroke-dasharray="1 3"/><path d="M20 14v4m-2-2h4"/></symbol>
+    <symbol id="motor-icon" viewBox="0 0 40 40"><path d="M6 30c7-4 18 3 28 0M14 28l6-11 6 11m-6-11v-4"/><circle cx="20" cy="10" r="4"/><circle cx="13" cy="29" r="1.7"/><circle cx="27" cy="29" r="1.7"/></symbol>
+    <symbol id="chaperonin-icon" viewBox="0 0 40 40"><ellipse cx="20" cy="17" rx="12" ry="6"/><ellipse cx="20" cy="17" rx="5" ry="2.5"/><path d="M8 17v7c0 8 24 8 24 0v-7m-18 5v7m6-6v7m6-8v7"/></symbol>
+    <symbol id="channel-icon" viewBox="0 0 40 40"><path d="M17 8v7m0 10v7M23 8v7m0 10v7M7 20h26m-5-4 5 4-5 4"/><circle cx="19" cy="14" r="3"/><circle cx="21" cy="25" r="3"/></symbol>
+    <symbol id="pit-icon" viewBox="0 0 40 40"><path d="M12 7v9c0 7 14 4 14 12 0 8-14 6-14-1v6"/><path d="M18 15c1 4 13 5 13 13" stroke-dasharray="1 2.3"/><circle cx="20" cy="27" r="2"/></symbol>
+    <symbol id="atp-icon" viewBox="0 0 40 40"><path d="M6 13h28M8 10h24m-12 3v10"/><ellipse cx="20" cy="25" rx="8" ry="5"/><path d="m15 22-2 5 5 3m6-9 3 4-3 4"/><circle cx="20" cy="5" r="1.5"/></symbol>
+  </svg>
+  <main id="aquarium" class="aquarium">
+    <header class="masthead">
+      <div class="brand"><span class="seal"><svg aria-hidden="true"><use href="#orbit-icon"/></svg></span><div>
+        <p class="eyebrow brand-note">The microscopic world</p>
+        <h1>Molecular Aquarium</h1>
+      </div></div>
+      <div class="main-controls">
+        <button type="button" id="playback" class="action" title="Pause or resume animation"><svg aria-hidden="true"><use href="#pause-icon"/></svg><span>Pause</span></button>
+        <button type="button" id="spatial-toggle" class="action" aria-pressed="false" title="Switch between the illustrated tank and 3D. In the 3D tank, Shift-drag to orbit."><svg aria-hidden="true"><use href="#cube-icon"/></svg><span>3D view</span></button>
+        <div class="zoom-control">
+          <label for="view-scale">Scale</label>
+          <input id="view-scale" type="range" min="60" max="145" step="5" value="100">
+          <button type="button" id="scale-reset" title="Reset scale to 100%" aria-label="Reset view scale to 100%">100%</button>
+        </div>
+        <button type="button" id="atmosphere-open" class="action" aria-haspopup="dialog" aria-controls="atmosphere-panel" title="Choose palette and soundscape"><svg aria-hidden="true"><use href="#atmosphere-icon"/></svg><span>Atmosphere</span></button>
+        <button type="button" id="glass" class="action" title="Hide the interface for an uninterrupted view"><svg aria-hidden="true"><use href="#glass-icon"/></svg><span>Glass view</span></button>
+      </div>
+    </header>
+    <div class="layout">
+      <figure class="tank" aria-labelledby="scene-title">
+        <canvas id="tank" role="img" aria-label="A dark molecular habitat: protein ribbons drift, tiny motors walk a filament, and vesicles visit a membrane."></canvas>
+        <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="tank-top" aria-hidden="true">
+          <div class="plate"><span id="index">00</span><i></i><span id="region">Cytosol</span></div>
+          <div class="motion"><i></i><span id="motion">In motion</span></div>
+        </div>
+        <figcaption class="tank-caption">
+          <p class="eyebrow">In the tank</p>
+          <h2 id="scene-title">Living tank</h2>
+          <div class="scale" aria-hidden="true"><i></i><span>Illustrated · not to scale</span></div>
+        </figcaption>
+        <p id="canvas-fallback" hidden role="alert">This browser couldn't start the aquarium animation.</p>
+      </figure>
+      <aside class="guide" aria-label="Aquarium field guide">
+        <section class="collection" aria-labelledby="collection-title">
+          <div class="section-title habitat-picker"><h2 id="collection-title" class="eyebrow">Habitat</h2><select id="habitat-select" aria-labelledby="collection-title" title="Switch habitat"><option value="cytosol">Cytosol</option><option value="cell-edge">Cell edge</option><option value="mitochondrion">Mitochondrion</option><option value="drift">Drift</option></select></div>
+          <div>
+            <button type="button" id="habitat" class="exhibit habitat" aria-pressed="true"><span class="mini"><svg aria-hidden="true"><use href="#habitat-icon"/></svg></span><span class="exhibit-text"><strong>Living tank</strong><small id="habitat-subtitle">Cytosol</small></span><span class="exhibit-index">00</span></button>
+          </div>
+          <div class="section-title critter-head"><h3 id="critter-title" class="eyebrow">Critters</h3><span>8 close-ups</span></div>
+          <div id="specimen-list" class="exhibits specimen-list" role="group" aria-labelledby="critter-title"></div>
+        </section>
+        <section class="observation" aria-labelledby="watch-title">
+          <div class="section-title"><h2 id="watch-title" class="eyebrow"><span class="crosshair" aria-hidden="true">◎</span> Watch for</h2></div>
+          <div id="critter-options" class="critter-options" hidden>
+            <label for="critter-variant">Build</label><div class="build-control"><select id="critter-variant"></select><button type="button" id="parts-button" aria-haspopup="dialog" aria-controls="parts-panel">Parts…</button></div>
+            <label for="critter-tempo">Tempo</label><div class="tempo-control"><input id="critter-tempo" type="range" min="0.4" max="1.6" step="0.05" value="1"><output id="tempo-value" for="critter-tempo">1×</output></div>
+          </div>
+          <p id="watch">Not every encounter sticks. Watch for a match, or drag the water to nudge nearby molecules.</p>
+          <div class="phase"><span class="phase-dot" aria-hidden="true"></span><span id="phase">Between encounters</span></div>
+        </section>
+        <div class="view-controls">
+          <div id="tour-status" class="tour-status" hidden><div><span id="tour-label"></span><button type="button" id="tour-next" aria-label="Next tour stop">Next ›</button></div><progress id="tour-progress" aria-label="Time until next tour stop"></progress></div>
+        <div class="tour-row"><button type="button" id="tour" class="tour" role="switch" aria-checked="false" title="Cycle the chosen habitat and its critter close-ups"><span class="switch" aria-hidden="true"></span>Critter tour</button><div class="seed-actions"><button type="button" id="seed-panel-open" class="reseed" aria-haspopup="dialog" aria-controls="seed-panel"><span id="seed-panel-text">Seeds</span></button><button type="button" id="reseed" class="reseed seed-quick" title="Shuffle tank" aria-label="Shuffle tank"><svg aria-hidden="true"><use href="#shuffle-icon"/></svg></button></div></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="seed-panel" class="seed-panel" aria-labelledby="seed-heading">
+    <div class="seed-head">
+      <div><p id="seed-world" class="eyebrow">Cytosol</p><h2 id="seed-heading">Tank seeds</h2></div>
+      <button type="button" id="seed-panel-close" class="seed-close" aria-label="Close seed picker" title="Close seed picker">×</button>
+    </div>
+    <p class="seed-intro">A code like MT-21 includes its habitat. A number alone uses the current habitat.</p>
+    <div class="seed-current"><span>Current seed</span><output id="seed-current"></output></div>
+    <form id="seed-form" class="seed-form" novalidate>
+      <label for="seed-entry">Seed code</label>
+      <div><input type="text" id="seed-entry" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button type="submit" id="seed-load" class="seed-button">Load</button></div>
+    </form>
+    <div class="seed-panel-actions">
+      <button type="button" id="seed-shuffle" class="seed-button"><svg aria-hidden="true"><use href="#shuffle-icon"/></svg> Shuffle</button>
+      <button type="button" id="seed-pin" class="seed-button" aria-pressed="false">Pin this seed</button>
+      <button type="button" id="seed-copy-link" class="seed-button" hidden>Copy link</button>
+    </div>
+    <div class="seed-section"><h3 class="eyebrow">Pinned seeds</h3><span id="seed-count"></span></div>
+    <p id="seed-empty" class="seed-empty">Reading the seed shelf…</p>
+    <ul id="seed-list" class="seed-list"></ul>
+    <p id="seed-status" class="seed-status" role="status"></p>
+  </dialog>
+  <dialog id="parts-panel" class="seed-panel parts-panel" aria-labelledby="parts-title">
+    <div class="seed-head"><div><p class="eyebrow">Critter assembly</p><h2 id="parts-title">Parts</h2></div><button type="button" id="parts-close" class="seed-close" aria-label="Close Parts" title="Close Parts">×</button></div>
+    <p class="seed-intro">Swap one part at a time. The close-up changes behind this panel.</p>
+    <div id="parts-fields" class="parts-fields"></div>
+    <button type="button" id="parts-mix" class="seed-button">Mix parts</button>
+  </dialog>
+  <dialog id="atmosphere-panel" class="seed-panel atmosphere-panel" aria-labelledby="atmosphere-title">
+    <div class="seed-head"><div><p class="eyebrow">Make it yours</p><h2 id="atmosphere-title">Atmosphere</h2></div><button type="button" id="atmosphere-close" class="seed-close" aria-label="Close atmosphere" title="Close atmosphere">×</button></div>
+    <div class="atmosphere-controls">
+      <div class="part-field"><label for="palette-select">Palette</label><select id="palette-select"><option value="midnight">Midnight reef</option><option value="glacier">Glacier blue</option><option value="ember">Ember glass</option><option value="orchid">Ultraviolet orchid</option></select></div>
+      <div class="part-field"><label for="soundscape-select">Soundscape</label><select id="soundscape-select"><option value="current">Quiet current</option><option value="chimes">Glass chimes</option><option value="hydrophone">Hydrophone</option></select><small id="sound-detail"></small></div>
+      <div class="part-field atmosphere-volume"><label for="sound-volume">Volume</label><div class="tempo-control"><input id="sound-volume" type="range" min="0" max="1" step="0.01" value="0.32"><output id="sound-level" for="sound-volume">32%</output></div></div>
+      <div class="seed-panel-actions"><button type="button" id="sound-toggle" class="seed-button" aria-pressed="false">Enable sound</button><button type="button" id="sound-sample" class="seed-button" disabled>Hear sample</button></div>
+      <p id="sound-status" class="seed-status" role="status">Starts muted. Soundscapes are imagined, not recordings.</p>
+      <a id="recorded-clip" class="recorded-clip" href="./aquarium-clip" hidden>Watch or download the 60-second clip <span aria-hidden="true">›</span></a>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -7,6 +7,7 @@ Human-readable blueprints that a capable AI can turn into personal software. Tra
 | Seed | Grows into | Status |
 | --- | --- | --- |
 | [Exedra](exedra/README.md) | A personal social news/entertainment app prepared by a varied AI cast using cheap background inference | v0.2 reference specification; fresh reconstruction not yet verified |
+| [Molecular Aquarium](molecular-aquarium/README.md) | A dark, interactive aquarium of molecular life | v0.1 seed with a [playable reference](https://matthewjosephtaylor.github.io/tech-seeds/molecular-aquarium/); fresh reconstruction not yet verified |
 
 ## Planting
 
@@ -17,5 +18,9 @@ Seeds are dated, curated specifications, not installers or autonomous authority.
 ## Contributing another seed
 
 Use `<name>/README.md` as the entrypoint. Include enough technical and creative material to build without private context; distinguish reference choices from essential behavior and unverified claims. Keep side effects auditable. Prefer a few dense files over a framework, registry or universal bootstrap script.
+
+## Playable references
+
+[Browse the demos](https://matthewjosephtaylor.github.io/tech-seeds/). One GitHub Pages site serves the `master` branch's `/docs` folder. Give each demo `docs/<seed-name>/index.html` and its own relative assets. Keep the creation seed at `<seed-name>/` in the repository, and link the two from their entry pages. Test the built app at the nested path before publishing. Commit only the intended public build, not private state or the development environment. No demo is required to plant a seed.
 
 [MIT license](LICENSE). This repository is the home of the collection; individual app data and credentials do not belong here.
