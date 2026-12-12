@@ -7,6 +7,7 @@ Human-readable blueprints that a capable AI can turn into personal software. Tra
 | Seed | Grows into | Status |
 | --- | --- | --- |
 | [Exedra](exedra/README.md) | A personal social news/entertainment app prepared by a varied AI cast using cheap background inference | v0.2 reference specification; fresh reconstruction not yet verified |
+| [Hands-Free Voice](hands-free-voice/README.md) | Talk to an agent while it works, filter by your voice and hear replies written for the ear | v0.1 reference specification; fresh reconstruction not yet verified |
 | [Molecular Aquarium](molecular-aquarium/README.md) | A dark, interactive aquarium of molecular life | v0.1 seed with a [playable reference](https://matthewjosephtaylor.github.io/tech-seeds/molecular-aquarium/); fresh reconstruction not yet verified |
 
 ## Planting
